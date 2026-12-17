@@ -1,0 +1,352 @@
+{
+  "signedContributors": [
+    {
+      "name": "dbentley-vsql",
+      "id": 212612724,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "malone-at-work",
+      "id": 238572316,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "tomas-villagesql",
+      "id": 247905169,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "villagedeb",
+      "id": 231726126,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "villagedominic",
+      "id": 209023549,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "villagesql-adam",
+      "id": 249781459,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "villagestevers",
+      "id": 209132500,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-02-19"
+    },
+    {
+      "name": "dveeden",
+      "id": 1272980,
+      "comment_id": -1,
+      "body": "I have read the CLA Document and I hereby sign the CLA",
+      "created_at": "2026-02-01"
+    },
+    {
+      "name": "renecannao",
+      "id": 3645227,
+      "comment_id": 4275267572,
+      "created_at": "2026-04-19T05:39:24Z",
+      "repoId": 975757837,
+      "pullRequestNo": 239
+    },
+    {
+      "name": "pyshx",
+      "id": 42397980,
+      "comment_id": 4356950586,
+      "created_at": "2026-04-30T23:56:13Z",
+      "repoId": 975757837,
+      "pullRequestNo": 412
+    },
+    {
+      "name": "leeca-vsql",
+      "id": 282692954,
+      "comment_id": 4455165437,
+      "created_at": "2026-05-14T22:15:22Z",
+      "repoId": 975757837,
+      "pullRequestNo": 513
+    },
+    {
+      "name": "anand-trehan",
+      "id": 45766372,
+      "comment_id": 4455257969,
+      "created_at": "2026-05-14T22:32:26Z",
+      "repoId": 975757837,
+      "pullRequestNo": 514
+    },
+    {
+      "name": "wipheg",
+      "id": 63744049,
+      "comment_id": 4670866876,
+      "created_at": "2026-06-10T13:42:00Z",
+      "repoId": 975757837,
+      "pullRequestNo": 646
+    },
+    {
+      "name": "ronaldbradford",
+      "id": 125476,
+      "comment_id": 4694791816,
+      "created_at": "2026-06-12T19:54:46Z",
+      "repoId": 1150557439,
+      "pullRequestNo": 22
+    },
+    {
+      "name": "solomonope",
+      "id": 2082470,
+      "comment_id": 4762021611,
+      "created_at": "2026-06-21T12:47:17Z",
+      "repoId": 975757837,
+      "pullRequestNo": 678
+    },
+    {
+      "name": "samkhn",
+      "id": 17342054,
+      "comment_id": 5053243351,
+      "created_at": "2026-07-23T01:11:53Z",
+      "repoId": 975757837,
+      "pullRequestNo": 864
+    },
+    {
+      "name": "EvgeniyPatlan",
+      "id": 18436759,
+      "comment_id": 5178698785,
+      "created_at": "2026-08-04T12:00:24Z",
+      "repoId": 975757837,
+      "pullRequestNo": 931
+    },
+    {
+      "name": "sjmudd",
+      "id": 116250,
+      "comment_id": 5385522274,
+      "created_at": "2026-08-23T10:27:02Z",
+      "repoId": 975757837,
+      "pullRequestNo": 1040
+    },
+    {
+      "name": "jobala",
+      "id": 12011447,
+      "comment_id": 5399890653,
+      "created_at": "2026-08-24T18:56:31Z",
+      "repoId": 975757837,
+      "pullRequestNo": 1047
+    },
+    {
+      "name": "robgolebiowski-vsql",
+      "id": 289617176,
+      "comment_id": 5450381185,
+      "created_at": "2026-08-28T08:42:30Z",
+      "repoId": 1206002363,
+      "pullRequestNo": 75
+    },
+    {
+      "name": "katcosgrove",
+      "id": 22032257,
+      "comment_id": 5718484663,
+      "created_at": "2026-09-17T17:21:09Z",
+      "repoId": 1206002363,
+      "pullRequestNo": 77
+    },
+    {
+      "name": "jp-vsql",
+      "id": 304556035,
+      "comment_id": 5789476319,
+      "created_at": "2026-09-23T05:14:30Z",
+      "repoId": 1331399775,
+      "pullRequestNo": 2
+    },
+    {
+      "name": "kash2104",
+      "id": 141061817,
+      "comment_id": 5855960338,
+      "created_at": "2026-09-27T12:48:29Z",
+      "repoId": 975757837,
+      "pullRequestNo": 1230
+    },
+    {
+      "name": "ademidoff",
+      "id": 81549,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": ""
+    },
+    {
+      "name": "boris-ilijic",
+      "id": 1659646,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "dAdAbird",
+      "id": 11315136,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "hrvojem",
+      "id": 2334261,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "igroene",
+      "id": 9805809,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "mayankshah1607",
+      "id": 30319228,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "Nachichuri",
+      "id": 38166071,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "thefactremains",
+      "id": 20331166,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "tplavcic",
+      "id": 4625195,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "utdrmac",
+      "id": 4413670,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "vadimtk",
+      "id": 290907,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-10-1"
+    },
+    {
+      "name": "village-dave",
+      "id": 326568710,
+      "comment_id": 6369647456,
+      "created_at": "2026-10-23T16:27:38Z",
+      "repoId": 1331399775,
+      "pullRequestNo": 4
+    },
+    {
+      "name": "Tyagiquamar",
+      "id": 104281681,
+      "comment_id": 6407166757,
+      "created_at": "2026-10-26T02:53:58Z",
+      "repoId": 975757837,
+      "pullRequestNo": 1452
+    },
+    {
+      "name": "catalinbp",
+      "id": 273088620,
+      "comment_id": -1,
+      "body": "Corp CLA: Percona",
+      "created_at": "2026-11-04T00:00:00Z"
+    },
+    {
+      "name": "shelby-fulton-villageSQL",
+      "id": 295862716,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-11-18"
+    },
+    {
+      "name": "village-matthew",
+      "id": 326538861,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-11-18"
+    },
+    {
+      "name": "dantrapp",
+      "id": 125120,
+      "comment_id": 7202353412,
+      "created_at": "2026-11-26T20:08:57Z",
+      "repoId": 1271517065,
+      "pullRequestNo": 9
+    },
+    {
+      "name": "MohanadKh03",
+      "id": 67065678,
+      "comment_id": 7655645428,
+      "created_at": "2026-12-12T16:33:25Z",
+      "repoId": 975757837,
+      "pullRequestNo": 1794
+    },
+    {
+      "name": "aly-vsql",
+      "id": 300297865,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    },
+    {
+      "name": "Bernardo-vsql",
+      "id": 336635683,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    },
+    {
+      "name": "dfinkel-village",
+      "id": 289772594,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    },
+    {
+      "name": "niklas-villagesql",
+      "id": 297885978,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    },
+    {
+      "name": "village-tom",
+      "id": 312562408,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    },
+    {
+      "name": "villagesql-release-bot",
+      "id": 331057586,
+      "comment_id": -1,
+      "body": "Pre-approved: org member",
+      "created_at": "2026-12-16"
+    }
+  ]
+}
